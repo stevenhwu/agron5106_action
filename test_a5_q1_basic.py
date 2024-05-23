@@ -22,7 +22,7 @@ def test_f_to_c_3():
     assert actual == expected
 
 
-# def test_template():
-#     actual = a5_q1.a5_q1(None, None, None)
-#     expected = 0
-#     assert actual == expected
+def test_template():
+    actual = a5_q1.a5_q1(None, None, None)
+    expected = 0
+    assert actual == expected

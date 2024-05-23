@@ -27,5 +27,5 @@ def test_absolute_zero2():
 
 def test_absolute_zero3():
     actual = a5_q1.a5_q1("K", "F", -100)
-    expected = None
+    expected = False
     assert actual == expected

@@ -22,8 +22,8 @@ test_that("basic f to c v3", {
 })
 
 # Template. FAIL the test.
-# test_that("", {
-#     object <- a5_q1(NA, NA, NA)
-#     expected <- 0
-#     expect_equal(object, expected)
-# })
+test_that("", {
+    object <- a5_q1(NA, NA, NA)
+    expected <- 0
+    expect_equal(object, expected)
+})
