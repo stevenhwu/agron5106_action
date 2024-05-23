@@ -30,6 +30,6 @@ test_that("Check absolute zero error", {
 
 # FAIL the test
 test_that("Warning absolute zero", {
-    expect_warning(a5_q1("K", "F", -100), "less than absolute zero. Extra part that failed this test")
-    # expect_warning(a5_q1("K", "F", -100), "less than absolute zero.") # This will pass the test
+    #expect_warning(a5_q1("K", "F", -100), "less than absolute zero. Extra part that failed this test")
+    expect_warning(a5_q1("K", "F", -100), "less than absolute zero.") # This will pass the test
 })
