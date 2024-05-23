@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-20.04
     strategy:
       matrix:
-        r-version: ['4.1']
+        r-version: ['latest']
 
     steps:
       - uses: actions/checkout@v4
@@ -32,9 +32,9 @@ jobs:
           r-version: ${{ matrix.r-version }}
       - name: Install dependencies
         run: |
-          install.packages(c("remotes","testthat"))
-          remotes::install_deps(dependencies = TRUE)
+          install.packages(c("testthat"))
         shell: Rscript {0}
+        #remotes::install_deps(dependencies = TRUE)
         # install.packages(c("remotes", "rcmdcheck"))
       - name: Check
         # run: rcmdcheck::rcmdcheck(args = "--no-manual", error_on = "error")
